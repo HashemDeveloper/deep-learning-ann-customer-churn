@@ -20,6 +20,7 @@ with open('label_encoder_genger.pkl', 'rb') as file:
 ## Scaler
 with open('scaler.pkl', 'rb') as file:
     scaler=pickle.load(file)
+print(scaler.feature_names_in_)
 
 ## streamlit app
 st.title('Customer Churn Prediction')
